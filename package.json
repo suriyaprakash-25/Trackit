@@ -38,7 +38,7 @@
     "framer-motion": "^12.6.3",
     "ioredis": "^5.11.1",
     "lucide-react": "^0.487.0",
-    "mongoose": "^8.24.8",
+    "mongoose": "^8.24.10",
     "next": "^15.5.29",
     "next-auth": "^4.24.15",
     "postcss": "^8.5.32",
