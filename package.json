@@ -38,7 +38,7 @@
     "framer-motion": "^12.6.3",
     "ioredis": "^5.11.1",
     "lucide-react": "^0.487.0",
-    "mongoose": "^8.24.8",
+    "mongoose": "^9.13.4",
     "next": "^15.5.29",
     "next-auth": "^4.24.15",
     "postcss": "^8.5.32",
@@ -60,7 +60,7 @@
     "@vitest/coverage-v8": "^5.1.0",
     "eslint": "^9.39.5",
     "eslint-config-next": "^15.5.29",
-    "mongodb-memory-server": "^11.3.0",
+    "mongodb-memory-server": "^12.0.0",
     "typescript": "5.8.2",
     "vitest": "^5.1.0"
   },
