@@ -46,4 +46,8 @@ next-env.d.ts
 # Playwright
 /test-results/
 /playwright-report/
-config.bat
+
+# environment files
+.env
+.env.*
+!.env.example
